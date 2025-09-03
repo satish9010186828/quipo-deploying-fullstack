@@ -1,0 +1,30 @@
+.address-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.address-card {
+  background: linear-gradient(90deg, #dcedc8, #c5e1a5);
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.address-card:hover {
+  transform: translateY(-3px);
+}
+
+.no-address {
+  text-align: center;
+  font-style: italic;
+  color: #888;
+}
+
+
+.error-message {
+  color: #ff4d4f;
+  font-size: 13px;
+  margin-bottom: 10px;
+}

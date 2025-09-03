@@ -1,0 +1,246 @@
+/* Container for the whole page */
+.form-page-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Page header */
+.form-page-container h1 {
+  text-align: center;
+  color: #4a90e2;
+  margin-bottom: 20px;
+}
+
+/* Customer form and address form sections */
+.customer-form,
+.address-form {
+  background-color: #f0f8ff; /* light blue */
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Form input fields */
+.customer-form input,
+.address-card input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Address card inside AddressForm */
+.address-card {
+  background-color: #e0f7fa; /* lighter teal */
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  position: relative;
+}
+
+/* Buttons */
+.add-address-button,
+.remove-address-button,
+.submit-button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+/* Add address button */
+.add-address-button {
+  background-color: #4caf50;
+  color: white;
+}
+
+/* Remove address button */
+.remove-address-button {
+  background-color: #f44336;
+  color: white;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+/* Submit button */
+.submit-button {
+  background-color: #2196f3;
+  color: white;
+  width: 100%;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* Hover effects for buttons */
+.add-address-button:hover {
+  background-color: #45a049;
+}
+
+.remove-address-button:hover {
+  background-color: #e53935;
+}
+
+.submit-button:hover {
+  background-color: #1976d2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .form-page-container {
+    padding: 15px;
+  }
+
+  .customer-form,
+  .address-form {
+    padding: 15px;
+  }
+
+  .submit-button {
+    font-size: 14px;
+  }
+}
+
+
+/* errore */
+
+
+/* --------- FORM PAGE CONTAINER --------- */
+.form-page-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+/* --------- HEADINGS --------- */
+.form-page-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.form-page-container h2 {
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* --------- INPUT FIELDS --------- */
+.customer-form input,
+.address-form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 5px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.customer-form input:focus,
+.address-form input:focus {
+  border-color: #007bff;
+}
+
+/* --------- ERROR MESSAGES --------- */
+.error-message {
+  color: #ff4d4f;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* --------- ADDRESS CARD --------- */
+.address-form .address-card {
+  border: 1px solid #e0e0e0;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  background-color: #fafafa;
+  position: relative;
+}
+
+/* Remove button for addresses */
+.remove-address-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.remove-address-button:hover {
+  background-color: #e0363f;
+}
+
+/* Add Address Button */
+.add-address-button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.add-address-button:hover {
+  background-color: #218838;
+}
+
+/* --------- SUBMIT BUTTON --------- */
+.submit-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 25px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+/* Disabled button */
+.submit-button:disabled {
+  background-color: #a0a0a0;
+  cursor: not-allowed;
+  color: #f1f1f1;
+}
+
+/* --------- RESPONSIVE --------- */
+@media (max-width: 768px) {
+  .form-page-container {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  .submit-button,
+  .add-address-button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

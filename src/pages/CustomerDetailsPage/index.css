@@ -1,0 +1,38 @@
+
+
+body {
+  height: 100vh;
+}
+
+.details-page-container {
+  max-width: 900px;
+  margin: 0 auto;
+
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  text-align: center;
+  color: #4a90e2;
+  margin-bottom: 20px;
+}
+
+.customer-card {
+  background: linear-gradient(90deg, #ffe0b2, #ffcc80);
+  padding: 20px;
+  border-radius: 10px;
+  
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.addresses-header {
+  color: #4a90e2;
+  margin-bottom: 12px;
+}
+
+.loading {
+  text-align: center;
+  font-style: italic;
+}

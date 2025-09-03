@@ -1,0 +1,94 @@
+.list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.customer-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #ffecd2, #fcb69f);
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.customer-card:hover {
+  transform: translateY(-3px);
+}
+
+
+
+
+
+.customer-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.delete-button {
+  background-color: #e74c3c;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.delete-button:hover {
+  background-color: #c0392b;
+}
+
+.no-data {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
+
+@media (max-width: 500px) {
+  .customer-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .delete-button {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+
+.customer-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.action-button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  color: white;
+}
+
+.add-button {
+  background-color: #4caf50;
+}
+
+.edit-button {
+  background-color: #2196f3;
+}
+
+.delete-button {
+  background-color: #f44336;
+}
+
+.action-button:hover {
+  opacity: 0.85;
+}
